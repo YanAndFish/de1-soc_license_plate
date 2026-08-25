@@ -1,3 +1,5 @@
+
+
 # Design of Image Recognition System Based on FPGA
 
 ## Hardware Architecture
@@ -37,7 +39,7 @@
    ```
    You can find make's files in the Bin folder in the current directory.
 5. Copy `opencl_host/program` in your SD Card Ubuntu file system
-6. Copy `opencl_host/program/bin/YUYV2RGBHSV/top.rbf` in you SD Card boot partition and rename `opencl.rbf`
+6. Copy `opencl_host/program/bin/YUYV2RGBHSV/top.rbf` in your SD Card boot partition and rename `opencl.rbf`
 7. In DE1-SOC Ubuntu system,open the `Terminal` to make APP.
    ```
    cd opencl_host/program
